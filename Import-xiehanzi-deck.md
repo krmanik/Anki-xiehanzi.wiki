@@ -29,3 +29,4 @@ Same steps can be followed for MacOS and Linux
 ![Image Import Mobile](https://github.com/infinyte7/Anki-maobi/blob/master/image/Import_in_mobile.png)
 
 ### Import in AnkiMobile
+

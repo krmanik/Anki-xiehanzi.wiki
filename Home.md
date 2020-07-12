@@ -10,7 +10,7 @@ Know more about Anki
 - [Import xiehanzi deck](https://github.com/infinyte7/Anki-xiehanzi/wiki/Import-xiehanzi-deck)
 
 ### To create word list
-[Anki Chinese Vocabulary Generator](https://github.com/infinyte7/Anki-Chinese-Vocabulary-Generator)
+- [Anki Chinese Vocabulary Generator](https://github.com/infinyte7/Anki-Chinese-Vocabulary-Generator)
 
 ### Update existing deck
 - [Update xiehanzi deck](https://github.com/infinyte7/Anki-xiehanzi/wiki/Update-xiehanzi-deck-on-AnkiDesktop)

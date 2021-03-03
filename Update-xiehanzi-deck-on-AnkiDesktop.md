@@ -3,17 +3,17 @@ Update existing xiehanzi deck
 ### Front
 Copy this and paste into front side of card template
 
-https://github.com/infinyte7/Anki-xiehanzi/blob/master/Versions/Version%201.4/front.html
+https://github.com/infinyte7/Anki-xiehanzi/blob/master/Versions/Version%201.7/front.html
 
 ### CSS
 Copy this and paste into styling css of card template
 
-https://github.com/infinyte7/Anki-xiehanzi/blob/master/Versions/Version%201.4/card.css
+https://github.com/infinyte7/Anki-xiehanzi/blob/master/Versions/Version%201.7/card.css
 
 ### Back
 Copy this and paste into back side of card template
 
-https://github.com/infinyte7/Anki-xiehanzi/blob/master/Versions/Version%201.4/back.html
+https://github.com/infinyte7/Anki-xiehanzi/blob/master/Versions/Version%201.7/back.html
 
 ### This Deck used three images so download and copy that image to collection.media folder.
 

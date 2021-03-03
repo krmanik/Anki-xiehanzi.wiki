@@ -1,5 +1,14 @@
 Update existing xiehanzi deck
 
+To update decks html and css
+1. Open Anki
+2. Select xiehanzi deck
+3. Click study now
+4. Click edit (bottom left corner)
+5. Click cards
+6. Now copy front.html to Front Template, back.html to back template and card.css to styling.
+
+Below are front.html, back.html and card.css
 ### Front
 Copy this and paste into front side of card template
 

@@ -6,7 +6,8 @@ To update decks html and css
 3. Click study now
 4. Click edit (bottom left corner)
 5. Click cards
-6. Now copy front.html to Front Template, back.html to back template and card.css to styling.
+6. Now copy front.html to Front Template, back.html to back template and card.css to styling from [Version 1.7](https://github.com/infinyte7/Anki-xiehanzi/tree/master/Versions/Version%201.7).
+7. Click ```RAW``` to view text only and copy.
 
 Below are front.html, back.html and card.css
 ### Front
